@@ -5,28 +5,32 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="The portfolio website for game designer and software developer Robin Davis aka RiELViS.">
         <title>Robin Davis - Game Designer & Software Developer</title>
-        <link rel="icon" type="image/png" href="">
-        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/png" href="#">
+        <link rel="stylesheet" href="css/styles.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
     </head>
     <body>
-        <nav>
-            <div class="wordmark">
-                <h1>ROBIN DAVIS</h1>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#">HOME</a></li>
-                <li><a href="#">ABOUT</a></li>
-                <li><a href="#">PROJECTS</a></li>
-                <li><a href="#">RESUME</a></li>
-            </ul>
-            <div class="btns">
-                <button class="contact-btn">CONTACT</button>
-            </div>
-        </nav>
+        <header class="header">
+
+            <a class="wordmark" href="#home">
+                ROBIN <span>DAVIS</span>
+            </a>
+
+            <i class="bx bx-menu" id="menu-icon"></i>
+
+            <nav class="navbar">
+                <a href="#home">HOME</a>
+                <a href="#about">ABOUT</a>
+                <a href="#projects">PROJECTS</a>
+                <a href="#resume">RESUME</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+
+        </header>
         
-        <script src="script.js"></script>
+        <script src="js/script.js"></script>
     </body>
 </html>
