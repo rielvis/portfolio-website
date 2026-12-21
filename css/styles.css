@@ -7,12 +7,114 @@
     font-family: 'Instrument Sans', sans-serif;
 }
 :root {
-    --prp-color-full: #131327;
-    --ong-color-full: #FF464E;
-    --grn-color-full: #0A7A4B;
-    --grn-color-lite: #CEE4DB;
+    --plu-color-5: #131327;
+    --plu-color-4: #424252;
+    --plu-color-3: #71717D;
+    --plu-color-2: #A1A1A9;
+    --plu-color-1: #D0D0D4;
+    --crl-color-5: #FF464E;
+    --crl-color-4: #FF6B71;
+    --crl-color-3: #FF9095;
+    --crl-color-2: #FFB5B8;
+    --crl-color-1: #FFDADC;
+    --grn-color-5: #0A7A4B;
+    --grn-color-4: #3B956F;
+    --grn-color-3: #6CAF93;
+    --grn-color-2: #9DCAB7;
+    --grn-color-1: #CEE4DB;
 }
 html {
     font-size: 60%;
     overflow-x: hidden;
 }
+body {
+    @media (prefers-color-scheme: light){
+        background-color: var(--plu-color-1);
+        color: var(--plu-color-5);
+    }
+    @media (prefers-color-scheme: dark){
+        background-color: var(--plu-color-5);
+        color: var(--plu-color-1);
+    }
+}
+
+
+/*vvv HEADER NAVBAR ELEMENTS vvv*/
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 3rem 10%;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    @media (prefers-color-scheme: light){
+        background-color: var(--grn-color-5); 
+        border-bottom: 0.5rem solid var(--crl-color-5);
+    }
+    @media (prefers-color-scheme: dark){ 
+        background-color: var(--crl-color-5); 
+        border-bottom: 0.5rem solid var(--grn-color-5);
+    }
+}
+.header a {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+#menu-icon {
+    font-size: 3.5rem;
+    color: var(--plu-color-5);
+    display: none;
+}
+
+.wordmark {
+    font-size: 3rem;
+    color: var(--plu-color-5);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    @media (prefers-color-scheme: light){
+        color: var(--plu-color-1);
+        text-shadow: 0 0 10px var(--plu-color-5);
+    }
+    @media (prefers-color-scheme: dark){
+        color: var(--plu-color-5); 
+    }
+}
+.wordmark:hover {
+    @media (prefers-color-scheme: light){
+        text-shadow: 0 0 10px var(--plu-color-1);
+    }
+    @media (prefers-color-scheme: dark){
+        color: var(--plu-color-1);
+        text-shadow: 0 0 10px var(--plu-color-5);
+    }
+}
+
+.navbar a {
+    font-size: 1.8rem;
+    margin: 2rem;
+    font-weight: 500;
+    transition: 0.2s ease-in-out;
+    @media (prefers-color-scheme: light){
+        color: var(--plu-color-1);
+        text-shadow: 0 0 10px var(--plu-color-5);
+    }
+    @media (prefers-color-scheme: dark){
+        color: var(--plu-color-5);
+    }
+}
+.navbar a:hover {
+    @media (prefers-color-scheme: light){
+        text-shadow: 0 0 10px var(--plu-color-1);
+    }
+    @media (prefers-color-scheme: dark){
+        color: var(--plu-color-1);
+        text-shadow: 0 0 10px var(--plu-color-5);
+    }
+}
+/*^^^ HEADER NAVBAR ELEMENTS ^^^*/
+
