@@ -2,19 +2,28 @@
 
 //// HERO SLIDER AUTO SCROLL
 const slider = document.querySelector('.slider');
-const slides = slider.querySelectorAll('.slider-image');
-
+const slides = slider.querySelectorAll('img');
 let currentSlide = 0;
 
 function nextSlide() {
     currentSlide = (currentSlide + 1) % slides.length;
 
-    slides[currentSlide].scrollIntoView({
-        behavior: 'smooth',
-        block: 'nearest',
-        inline: 'start'
+    slider.scrollTo({
+        left: currentSlide * slider.clientWidth,
+        behavior: 'smooth'
     });
 }
 
 //...automatically change slides every 5 seconds
-setInterval(nextSlide, 6000);
+setInterval(nextSlide, 5000);
+
+
+//// HERO SLIDER SIZING WITH HEADER
+const header = document.querySelector('.header');
+
+new ResizeObserver(() => {
+    document.documentElement.style.setProperty(
+        '--header-height',
+        `${header.getBoundingClientRect().height}px`
+    );
+}).observe(header);
