@@ -147,7 +147,7 @@ body {
     display: flex;
     width: 100%;
     height: 100dvh; /*dvh = dynamic view height*/
-    overflow-x: auto;
+    overflow-x: hidden;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
 }
