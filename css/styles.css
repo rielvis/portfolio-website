@@ -28,14 +28,8 @@ html {
     overflow-x: hidden;
 }
 body {
-    @media (prefers-color-scheme: light){
-        background-color: var(--plu-color-1);
-        color: var(--plu-color-5);
-    }
-    @media (prefers-color-scheme: dark){
-        background-color: var(--plu-color-5);
-        color: var(--plu-color-1);
-    }
+    background-color: var(--plu-color-5);
+    color: var(--plu-color-1);
 }
 
 
@@ -50,14 +44,8 @@ body {
     justify-content: space-between;
     align-items: center;
     z-index: 1000;
-    @media (prefers-color-scheme: light){
-        background-color: var(--grn-color-5); 
-        border-bottom: 0.5rem solid var(--crl-color-5);
-    }
-    @media (prefers-color-scheme: dark){ 
-        background-color: var(--crl-color-5); 
-        border-bottom: 0.5rem solid var(--grn-color-5);
-    }
+    background-color: var(--crl-color-5); 
+    border-bottom: 0.5rem solid var(--grn-color-5);
 }
 .header a {
     font-family: 'Space Grotesk', sans-serif;
@@ -75,22 +63,11 @@ body {
     font-weight: 700;
     cursor: pointer;
     transition: 0.2s ease-in-out;
-    @media (prefers-color-scheme: light){
-        color: var(--plu-color-1);
-        text-shadow: 0 0 10px var(--plu-color-5);
-    }
-    @media (prefers-color-scheme: dark){
-        color: var(--plu-color-5); 
-    }
+    color: var(--plu-color-5);
 }
 .wordmark:hover {
-    @media (prefers-color-scheme: light){
-        text-shadow: 0 0 10px var(--plu-color-1);
-    }
-    @media (prefers-color-scheme: dark){
-        color: var(--plu-color-1);
-        text-shadow: 0 0 10px var(--plu-color-5);
-    }
+    color: var(--plu-color-1);
+    text-shadow: 0 0 10px var(--plu-color-5);
 }
 
 .navbar a {
@@ -98,22 +75,11 @@ body {
     margin: 2rem;
     font-weight: 500;
     transition: 0.2s ease-in-out;
-    @media (prefers-color-scheme: light){
-        color: var(--plu-color-1);
-        text-shadow: 0 0 10px var(--plu-color-5);
-    }
-    @media (prefers-color-scheme: dark){
-        color: var(--plu-color-5);
-    }
+    color: var(--plu-color-5);
 }
 .navbar a:hover {
-    @media (prefers-color-scheme: light){
-        text-shadow: 0 0 10px var(--plu-color-1);
-    }
-    @media (prefers-color-scheme: dark){
-        color: var(--plu-color-1);
-        text-shadow: 0 0 10px var(--plu-color-5);
-    }
+    color: var(--plu-color-1);
+    text-shadow: 0 0 10px var(--plu-color-5);
 }
 /*^^^ HEADER NAVBAR ELEMENTS ^^^*/
 
@@ -127,20 +93,11 @@ body {
     content: "";
     position: absolute;
     inset: 0;
-    @media (prefers-color-scheme: light){
-        background: radial-gradient(
-            ellipse at center,
-            transparent 40%,
-            var(--plu-color-3) 100%
-        );
-    }
-    @media (prefers-color-scheme: dark){
-        background: radial-gradient(
-            ellipse at center,
-            transparent 40%,
-            var(--plu-color-5) 100%
-        );
-    }
+    background: radial-gradient(
+        ellipse at center,
+        transparent 40%,
+        var(--plu-color-5) 100%
+    );
 }
 .slider {
     display: flex;
@@ -173,14 +130,8 @@ body {
     font-weight: 400;
     text-align: center;
     justify-content: center;
-    @media (prefers-color-scheme: light) {
-        background-color: var(--crl-color-4);
-        color: var(--plu-color-5);
-    }
-    @media (prefers-color-scheme: dark) {
-        background-color: var(--grn-color-3);
-        color: var(--plu-color-5);
-    }
+    background-color: var(--grn-color-3);
+    color: var(--plu-color-5);
 }
 .about-brief span {
     font-weight: 700;
