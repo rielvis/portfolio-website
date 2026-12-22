@@ -147,7 +147,7 @@ p { font-size: 2rem; }
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
     text-decoration: underline;
-    text-decoration-thickness: 10%;
+    text-decoration-thickness: 15%;
     color: var(--plu-color-5);
     transition: 0.2s ease-in-out;
 }
