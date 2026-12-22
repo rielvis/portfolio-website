@@ -31,15 +31,21 @@ body {
     background-color: var(--plu-color-5);
     color: var(--plu-color-1);
 }
-
+h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+h1 { font-size: 5rem; }
+h2 { font-size: 4rem; }
+h3 { font-size: 3rem; }
+p { font-size: 2rem; }
 
 /*vvv HEADER NAVBAR ELEMENTS vvv*/
 .header {
-    position: relative;
+    position: fixed;
     width: 100%;
     top: 0;
     left: 0;
-    padding: 3rem 10%;
+    padding: 1rem 10%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -125,27 +131,78 @@ body {
     position: relative;
     width: 100%;
     padding: 3rem 10%;
-    font-size: 3rem;
-    font-style: italic;
-    font-weight: 400;
+
     text-align: center;
     justify-content: center;
     background-color: var(--grn-color-3);
     color: var(--plu-color-5);
 }
+.about-brief p {
+    font-size: 2.5rem;
+    font-style: italic;
+    font-weight: 400;
+    padding-bottom: 2rem;
+}
 .about-brief span {
+    font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
-}
-
-.about-brief-link {
-    padding-top: 4rem;
-}
-.about-brief-link a {
-    color: var(--plu-color-5);
     text-decoration: underline;
+    text-decoration-thickness: 10%;
+    color: var(--plu-color-5);
     transition: 0.2s ease-in-out;
 }
-.about-brief-link a:hover {
+.about-brief span:hover {
     color: var(--plu-color-1);
     text-shadow: 0 0 10px var(--plu-color-5);
+}
+/*^^^ ABOUT BRIEF ELEMENTS ^^^*/
+
+/*vvv PROJECTS BRIEF ELEMENTS vvv*/
+.projects-brief {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    padding: 3rem 10%;
+
+    text-align: center;
+    justify-content: center;
+    background-color: var(--grn-color-2);
+    color: var(--plu-color-5);
+}
+.projects-header a {
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--plu-color-5);
+    transition: 0.2s ease-in-out;
+}
+.projects-header a:hover {
+    color: var(--plu-color-1);
+    text-shadow: 0 0 10px var(--plu-color-5);
+}
+
+.project-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    place-items: center;
+    gap: 3rem;
+    row-gap: 5rem;
+}
+.proj-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    overflow: hidden;
+}
+.proj-card img {
+    max-width: 100%;
+    border: 0.5rem solid var(--plu-color-5);
+    transition: 0.2s ease-in-out;
+}
+.proj-card img:hover {
+    border: 0.5rem solid var(--crl-color-5);
+    transform: scale(1.02);
 }

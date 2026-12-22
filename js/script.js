@@ -16,14 +16,3 @@ function nextSlide() {
 
 //...automatically change slides every 5 seconds
 setInterval(nextSlide, 5000);
-
-
-//// HERO SLIDER SIZING WITH HEADER
-const header = document.querySelector('.header');
-
-new ResizeObserver(() => {
-    document.documentElement.style.setProperty(
-        '--header-height',
-        `${header.getBoundingClientRect().height}px`
-    );
-}).observe(header);
